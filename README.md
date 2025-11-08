@@ -31,3 +31,29 @@ This repository serves as both a technical knowledge base and a reflection journ
 ### 🧱 Project Summary
 This journal ties together all hands-on labs into a cohesive story of progression from Help Desk to SOC analyst skills.  
 It demonstrates not only technical ability, but also the communication and documentation practices valued by employers.
+
+---
+
+## 🧱 Virtualization Environment
+
+This lab is fully virtualized to simulate a real-world IT environment.
+
+**Platform:** VirtualBox (or VMware Workstation / Hyper-V)  
+**Topology:**
+- 🖥️ Windows Server (Domain Controller / File Server)
+- 💻 Windows 10 Client(s)
+- 🧰 Security Tools VM (Kali Linux, Wazuh, Security Onion, etc.)
+- 🌐 pfSense (firewall + router)
+
+**Networking:**  
+- Internal NAT network for internet access  
+- Host-only network for isolated lab traffic  
+- Static IP addressing for critical systems  
+
+This setup demonstrates understanding of:
+- Virtual networking & isolation
+- Resource allocation (CPU, memory, storage)
+- Snapshot management
+- System provisioning and configuration in a virtual environment
+
+---
